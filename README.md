@@ -43,4 +43,5 @@ nb
 ---
 *Built on Linux by [@postsonde](https://postsonde.github.io) — Trust the code, not the pixels.* 🧛‍♂️
 
+---
 `[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
