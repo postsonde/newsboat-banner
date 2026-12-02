@@ -41,4 +41,6 @@ nb
 - [`newsboat`](https://newsboat.org)
 
 ---
-*Built on Linux by [@postsonde](https://github.com/postsonde) — Trust the code, not the pixels.* 🧛‍♂️
+*Built on Linux by [@postsonde](https://postsonde.github.io) — Trust the code, not the pixels.* 🧛‍♂️
+
+`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid]`
