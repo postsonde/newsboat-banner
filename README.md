@@ -1,6 +1,6 @@
 # ⚡ NEWSBOAT RAINBOW BANNER
-
-### 🌈 BOLD ANSI RAINBOW ASCII LAUNCHER FOR `newsboat`.
+> **⚡ RAW INTERFACE // postsonde·**<br>
+> ## 🌈 BOLD ANSI RAINBOW ASCII LAUNCHER FOR `newsboat`.
 
 ![Newsboat Rainbow Banner Preview](screenshot_newsboat.png)
 
@@ -16,12 +16,19 @@
 
 ## 🚀 Quick Install
 
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ### One-Liner (via `curl`)
 ```bash
 curl -fsSL https://github.com/postsonde/newsboat-banner/install_newsboat_banner.sh | bash && source ~/.bashrc
 ```
 
 ### Manual Install
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 git clone https://github.com/postsonde/newsboat-banner/install_newsboat_banner.sh
 cd newsboat-banner
@@ -31,6 +38,10 @@ source ~/.bashrc
 ```
 
 Run it with:
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 nb
 ```
@@ -44,4 +55,4 @@ nb
 *Built on Linux by [@postsonde](https://postsonde.github.io) — Trust the code, not the pixels.* 🧛‍♂️
 
 ---
-`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
+<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid</code></p>
