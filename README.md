@@ -1,6 +1,6 @@
 # ⚡ NEWSBOAT RAINBOW BANNER
 > **⚡ RAW INTERFACE // postsonde·**<br>
-> ## 🌈 BOLD ANSI RAINBOW ASCII LAUNCHER FOR `newsboat`.
+> # 🌈 BOLD ANSI RAINBOW ASCII LAUNCHER FOR `newsboat`.
 
 ![Newsboat Rainbow Banner Preview](screenshot_newsboat.png)
 
